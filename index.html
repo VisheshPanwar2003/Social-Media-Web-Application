@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Socialite UI</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #0b0f14;
+  color: #fff;
+}
+
+/* LAYOUT */
+.container {
+  display: grid;
+  grid-template-columns: 250px 1fr 320px;
+  height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+  padding: 20px;
+  border-right: 1px solid #1c222b;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  padding: 12px;
+  margin-bottom: 8px;
+  border-radius: 10px;
+  cursor: pointer;
+  color: #cbd5e1;
+}
+
+.menu-item:hover {
+  background: #141a22;
+}
+
+.active {
+  background: #0f2533;
+  color: #4da3ff;
+}
+
+/* MAIN */
+.main {
+  padding: 20px;
+  overflow-y: auto;
+}
+
+/* HEADER */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.search {
+  background: #141a22;
+  padding: 10px 15px;
+  border-radius: 20px;
+  width: 60%;
+  border: none;
+  color: #fff;
+}
+
+/* POST BOX */
+.post-box {
+  background: #141a22;
+  padding: 15px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+.post-box textarea {
+  width: 100%;
+  background: transparent;
+  border: none;
+  color: #fff;
+  resize: none;
+  height: 80px;
+}
+
+.post-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.btn {
+  background: #1d9bf0;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* POSTS */
+.post {
+  background: #141a22;
+  padding: 15px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.username {
+  font-weight: bold;
+}
+
+.handle {
+  color: #888;
+  font-size: 13px;
+}
+
+.post img {
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.post-actions-bottom {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 10px;
+  color: #aaa;
+}
+
+/* RIGHT PANEL */
+.right {
+  padding: 20px;
+  border-left: 1px solid #1c222b;
+}
+
+/* CARD */
+.card {
+  background: #141a22;
+  padding: 15px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+.trending-item {
+  margin-bottom: 12px;
+}
+
+.trending-item span {
+  color: #888;
+  font-size: 12px;
+}
+
+/* FOLLOW */
+.follow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.follow img {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.follow-info {
+  display: flex;
+  align-items: center;
+}
+
+.follow button {
+  background: #1c222b;
+  border: none;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 15px;
+  cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+    <div class="logo">Socialite</div>
+
+    <div class="menu-item active">Home</div>
+    <div class="menu-item">Explore</div>
+    <div class="menu-item">Messages</div>
+    <div class="menu-item">Bookmarks</div>
+    <div class="menu-item">Profile</div>
+    <div class="menu-item">Settings</div>
+  </div>
+
+  <!-- MAIN -->
+  <div class="main">
+
+    <div class="topbar">
+      <input class="search" placeholder="Search...">
+    </div>
+
+    <!-- POST BOX -->
+    <div class="post-box">
+      <textarea placeholder="What's happening?"></textarea>
+      <div class="post-actions">
+        <div>📷 😊</div>
+        <button class="btn">Post</button>
+      </div>
+    </div>
+
+    <!-- POST -->
+    <div class="post">
+      <div class="post-header">
+        <img class="avatar" src="https://i.pravatar.cc/40">
+        <div>
+          <div class="username">Sarah Wilson</div>
+          <div class="handle">@sarahw · 2h</div>
+        </div>
+      </div>
+
+      <p>
+        Just launched my new portfolio website! Built with Next.js & Tailwind 🚀
+      </p>
+
+      <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71">
+
+      <div class="post-actions-bottom">
+        <div>❤️ 234</div>
+        <div>💬 45</div>
+        <div>🔁 12</div>
+        <div>🔖</div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- RIGHT PANEL -->
+  <div class="right">
+
+    <!-- TRENDING -->
+    <div class="card">
+      <h3>Trending</h3>
+      <div class="trending-item">#ReactJS <br><span>12.5K posts</span></div>
+      <div class="trending-item">#NextJS15 <br><span>8.2K posts</span></div>
+      <div class="trending-item">#TailwindCSS <br><span>6.7K posts</span></div>
+      <div class="trending-item">#TypeScript <br><span>5.9K posts</span></div>
+    </div>
+
+    <!-- FOLLOW -->
+    <div class="card">
+      <h3>Who to follow</h3>
+
+      <div class="follow">
+        <div class="follow-info">
+          <img src="https://i.pravatar.cc/35">
+          <div>
+            <div>Sarah Wilson</div>
+            <small>@sarahw</small>
+          </div>
+        </div>
+        <button>Follow</button>
+      </div>
+
+      <div class="follow">
+        <div class="follow-info">
+          <img src="https://i.pravatar.cc/36">
+          <div>
+            <div>Mike Chen</div>
+            <small>@mikechen</small>
+          </div>
+        </div>
+        <button>Follow</button>
+      </div>
+
+      <div class="follow">
+        <div class="follow-info">
+          <img src="https://i.pravatar.cc/37">
+          <div>
+            <div>Emily Davis</div>
+            <small>@emilyd</small>
+          </div>
+        </div>
+        <button>Follow</button>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>
